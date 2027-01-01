@@ -156,7 +156,7 @@ a:hover g { opacity: 0.78; }
 </defs>
 <rect x="0" y="0" width="1200" height="812" fill="url(#bgGrad)"/>
 <rect x="0" y="0" width="1200" height="812" fill="url(#bgVignette)"/>
-<text x="36" y="48" class="brand" fill="rgba(255,255,255,0.94)">EDITORIAL · 2026</text>
+<text x="36" y="48" class="brand" fill="rgba(255,255,255,0.94)">EDITORIAL · 2027</text>
 <text x="1164" y="48" text-anchor="end" class="brand-sub">N° 047 SPONSORS · 04 TOOLS</text>
 <line x1="36" y1="62" x2="1164" y2="62" stroke="rgba(255,255,255,0.12)" stroke-width="1" opacity="0.6"/>
 <text x="36" y="150" class="display-title">Sponsors.</text>
